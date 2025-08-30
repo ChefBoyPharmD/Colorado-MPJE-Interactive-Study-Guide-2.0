@@ -1,0 +1,21 @@
+{
+  "short_name": "CO MPJE Study",
+  "name": "Colorado MPJE Interactive Study Guide",
+  "description": "An interactive tool to help pharmacy professionals prepare for the 2025 Colorado MPJE, with offline support.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f8f7f4",
+  "background_color": "#ffffff"
+}
